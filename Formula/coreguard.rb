@@ -3,8 +3,8 @@ class Coreguard < Formula
 
   desc "DNS-based ad/tracker blocking for macOS"
   homepage "https://github.com/chris-buckminster/coreguard"
-  url "https://github.com/chris-buckminster/coreguard/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "1d820f2e6bb7181f40e9040b6dea1cbb92dc708b9bda4cee64101caeaa23729a"
+  url "https://github.com/chris-buckminster/coreguard/archive/refs/tags/v2.0.0.tar.gz"
+  sha256 "afe7814cffcc01e73bc0a51cefeda5db3a8c5f69543243145c7a82575d733b96"
   license "MIT"
 
   depends_on :macos
@@ -12,67 +12,67 @@ class Coreguard < Formula
 
   resource "anyio" do
     url "https://files.pythonhosted.org/packages/96/f0/5eb65b2bb0d09ac6776f2eb54adee6abe8228ea05b20a5ad0e4945de8aac/anyio-4.12.1.tar.gz"
-    sha256 "1d820f2e6bb7181f40e9040b6dea1cbb92dc708b9bda4cee64101caeaa23729a"
+    sha256 "afe7814cffcc01e73bc0a51cefeda5db3a8c5f69543243145c7a82575d733b96"
   end
 
   resource "certifi" do
     url "https://files.pythonhosted.org/packages/af/2d/7bf41579a8986e348fa033a31cdd0e4121114f6bce2457e8876010b092dd/certifi-2026.2.25.tar.gz"
-    sha256 "1d820f2e6bb7181f40e9040b6dea1cbb92dc708b9bda4cee64101caeaa23729a"
+    sha256 "afe7814cffcc01e73bc0a51cefeda5db3a8c5f69543243145c7a82575d733b96"
   end
 
   resource "click" do
     url "https://files.pythonhosted.org/packages/3d/fa/656b739db8587d7b5dfa22e22ed02566950fbfbcdc20311993483657a5c0/click-8.3.1.tar.gz"
-    sha256 "1d820f2e6bb7181f40e9040b6dea1cbb92dc708b9bda4cee64101caeaa23729a"
+    sha256 "afe7814cffcc01e73bc0a51cefeda5db3a8c5f69543243145c7a82575d733b96"
   end
 
   resource "dnslib" do
     url "https://files.pythonhosted.org/packages/a2/71/269f74ef9bc8ca453af2e1768d4f4c8e7ef5f894d058d27fd1b69c754d7f/dnslib-0.9.26.tar.gz"
-    sha256 "1d820f2e6bb7181f40e9040b6dea1cbb92dc708b9bda4cee64101caeaa23729a"
+    sha256 "afe7814cffcc01e73bc0a51cefeda5db3a8c5f69543243145c7a82575d733b96"
   end
 
   resource "h2" do
     url "https://files.pythonhosted.org/packages/1d/17/afa56379f94ad0fe8defd37d6eb3f89a25404ffc71d4d848893d270325fc/h2-4.3.0.tar.gz"
-    sha256 "1d820f2e6bb7181f40e9040b6dea1cbb92dc708b9bda4cee64101caeaa23729a"
+    sha256 "afe7814cffcc01e73bc0a51cefeda5db3a8c5f69543243145c7a82575d733b96"
   end
 
   resource "hpack" do
     url "https://files.pythonhosted.org/packages/2c/48/71de9ed269fdae9c8057e5a4c0aa7402e8bb16f2c6e90b3aa53327b113f8/hpack-4.1.0.tar.gz"
-    sha256 "1d820f2e6bb7181f40e9040b6dea1cbb92dc708b9bda4cee64101caeaa23729a"
+    sha256 "afe7814cffcc01e73bc0a51cefeda5db3a8c5f69543243145c7a82575d733b96"
   end
 
   resource "httpcore" do
     url "https://files.pythonhosted.org/packages/06/94/82699a10bca87a5556c9c59b5963f2d039dbd239f25bc2a63907a05a14cb/httpcore-1.0.9.tar.gz"
-    sha256 "1d820f2e6bb7181f40e9040b6dea1cbb92dc708b9bda4cee64101caeaa23729a"
+    sha256 "afe7814cffcc01e73bc0a51cefeda5db3a8c5f69543243145c7a82575d733b96"
   end
 
   resource "httpx" do
     url "https://files.pythonhosted.org/packages/b1/df/48c586a5fe32a0f01324ee087459e112ebb7224f646c0b5023f5e79e9956/httpx-0.28.1.tar.gz"
-    sha256 "1d820f2e6bb7181f40e9040b6dea1cbb92dc708b9bda4cee64101caeaa23729a"
+    sha256 "afe7814cffcc01e73bc0a51cefeda5db3a8c5f69543243145c7a82575d733b96"
   end
 
   resource "hyperframe" do
     url "https://files.pythonhosted.org/packages/02/e7/94f8232d4a74cc99514c13a9f995811485a6903d48e5d952771ef6322e30/hyperframe-6.1.0.tar.gz"
-    sha256 "1d820f2e6bb7181f40e9040b6dea1cbb92dc708b9bda4cee64101caeaa23729a"
+    sha256 "afe7814cffcc01e73bc0a51cefeda5db3a8c5f69543243145c7a82575d733b96"
   end
 
   resource "idna" do
     url "https://files.pythonhosted.org/packages/6f/6d/0703ccc57f3a7233505399edb88de3cbd678da106337b9fcde432b65ed60/idna-3.11.tar.gz"
-    sha256 "1d820f2e6bb7181f40e9040b6dea1cbb92dc708b9bda4cee64101caeaa23729a"
+    sha256 "afe7814cffcc01e73bc0a51cefeda5db3a8c5f69543243145c7a82575d733b96"
   end
 
   resource "sniffio" do
     url "https://files.pythonhosted.org/packages/a2/87/a6771e1546d97e7e041b6ae58d80074f81b7d5121207425c964ddf5cfdbd/sniffio-1.3.1.tar.gz"
-    sha256 "1d820f2e6bb7181f40e9040b6dea1cbb92dc708b9bda4cee64101caeaa23729a"
+    sha256 "afe7814cffcc01e73bc0a51cefeda5db3a8c5f69543243145c7a82575d733b96"
   end
 
   resource "tomli" do
     url "https://files.pythonhosted.org/packages/82/30/31573e9457673ab10aa432461bee537ce6cef177667deca369efb79df071/tomli-2.4.0.tar.gz"
-    sha256 "1d820f2e6bb7181f40e9040b6dea1cbb92dc708b9bda4cee64101caeaa23729a"
+    sha256 "afe7814cffcc01e73bc0a51cefeda5db3a8c5f69543243145c7a82575d733b96"
   end
 
   resource "tomli-w" do
     url "https://files.pythonhosted.org/packages/19/75/241269d1da26b624c0d5e110e8149093c759b7a286138f4efd61a60e75fe/tomli_w-1.2.0.tar.gz"
-    sha256 "1d820f2e6bb7181f40e9040b6dea1cbb92dc708b9bda4cee64101caeaa23729a"
+    sha256 "afe7814cffcc01e73bc0a51cefeda5db3a8c5f69543243145c7a82575d733b96"
   end
 
   def install
